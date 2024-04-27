@@ -7,3 +7,15 @@ Documento IEEE830: https://wk.ar/IfL
 Planilla Historias de usuario: https://wk.ar/SkT
 
 Github Pages: https://moispc.github.io/fullstack2023/ (Después se cambiara por la nuevo DEMO)
+
+MIEMBROS DEL EQUIPO Y ROLES:
+* Diego Guzmán: Development Team | Back
+* Veronica Ludemann: Scrum Master y Development Team | Front
+* Gisele Lavisse: Development Team | Front
+* Carlos Alberto Nicolas Luna: Development Team | Back
+* Jimena Galleguillo: Development Team | Front
+* Luis Javier Garcia: Development Team | Front
+* Lucas Ariel Gelpi Fedorczuk: Development Team | Front
+* Cristian Ariel López: Development Team | Front
+* Agustin Nicolas Gallardo Rios: Development Team | Front
+
