@@ -1,12 +1,14 @@
 Bienvenidos!! 
 
-Links importantes:
+> Links importantes:
 
-Documento IEEE830: https://wk.ar/IfL
+* Documento IEEE830: https://wk.ar/IfL
 
-Planilla Historias de usuario: https://wk.ar/SkT
+* Planilla Historias de usuario: https://wk.ar/SkT
 
-Github Pages: https://moispc.github.io/fullstack2023/ (Después se cambiara por la nuevo DEMO)
+* Bitácora de reuniones: https://acortar.link/zZZI2e
+
+* Github Pages: https://moispc.github.io/fullstack2023/ (Después se cambiara por la nuevo DEMO)
 
 MIEMBROS DEL EQUIPO Y ROLES:
 * Diego Guzmán: Development Team | Back
