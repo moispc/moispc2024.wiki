@@ -1,1 +1,0 @@
- . . . se presentaran todos los inconvenientes presentes durante la ejecución de un Sprint 1 . . .
