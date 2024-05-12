@@ -1,3 +1,16 @@
+### RESULTADOS
+* Se llegan a todas las rubricas propuestas, hubo bastantes inconvenientes en la implementación de angular por problemas de ruteos, pero todo se ha ido solucionado entre todos.
+
+* 2 personas no participaron del sprint por problemas personales (Jimena Galleguillo - Luis Javier Garcia).
+
+* Con relación al backend se trabajo bien, si hubo algunos problemas en la implementación de la base de datos, pero se pudo lograr con éxito. 
+
+* **Nota:** Se han corregido los diagramas de clase y entidad - relacion para que sean representativos a lo que se trabajo en el backend y se normalizo de manera correcta,, los mismos están cargados en el repositorio en la carpeta BD
+
+
+***
+### REQUERIMIENTOS 
+
 **En relación al Frontend:**
 
 * Logra crear una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack.
