@@ -4,7 +4,7 @@ Bienvenidos!!
 
 * Documento IEEE830: https://wk.ar/IfL
 
-* Planilla Historias de usuario: https://wk.ar/SkT
+* Planilla Historias de usuario: https://acesse.one/1Oz6S
 
 * Bitácora de reuniones: https://acortar.link/zZZI2e
 
