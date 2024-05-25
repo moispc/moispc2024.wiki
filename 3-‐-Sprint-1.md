@@ -1,5 +1,5 @@
 ### RESULTADOS
-* Se llegan a todas las rubricas propuestas, hubo bastantes inconvenientes en la implementación de angular por problemas de ruteos, pero todo se ha ido solucionado entre todos.
+* Se llegan a casi todas las rubricas propuestas, hubo bastantes inconvenientes en la implementación de angular por problemas de ruteos, pero todo se ha ido solucionado entre todos.
 
 * 2 personas no participaron del sprint por problemas personales (Jimena Galleguillo - Luis Javier Garcia).
 
