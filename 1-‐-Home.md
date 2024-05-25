@@ -1,5 +1,7 @@
 Bienvenidos!! 
 
+**Nota: a partir del sprint 2 las tareas a desarrollar seran nombradas de manera estandarizada como #TK01, #TK02 para tener mas claridad.**
+
 > Links importantes:
 
 * Documento IEEE830: https://wk.ar/IfL
